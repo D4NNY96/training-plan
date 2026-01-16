@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lose Fat | BAIN FITNESS</title>
+<style>
+:root{--bg:#f4f6f8;--text:#222;--card:#fff;--muted:#5b6470;--border:#d7dbe0;--black:#000;--accent:#27ae60}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:#000;color:#fff;padding:70px 18px;text-align:center}
+header h1{margin:0;font-size:2.6rem;letter-spacing:2px}
+header p{margin:10px auto 0;max-width:900px;opacity:.85;letter-spacing:1px}
+.container{max-width:1100px;margin:auto;padding:22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 18px;margin:16px 0}
+h2{margin:0 0 10px}
+h3{margin:14px 0 8px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+table{width:100%;border-collapse:collapse;margin-top:10px;border:1px solid var(--border);border-radius:14px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:#000;color:#fff;text-align:left}
+ul{margin:8px 0 0 18px}
+ol{margin:8px 0 0 18px}
+.badge{display:inline-block;background:rgba(39,174,96,.12);color:var(--accent);padding:4px 10px;border-radius:999px;font-weight:700}
+hr{border:none;border-top:1px solid var(--border);margin:14px 0}
+label{display:block;margin-top:10px;font-weight:700}
+input,select,textarea{padding:10px;border-radius:12px;border:1px solid var(--border);max-width:520px;width:100%}
+.btn{display:inline-block;margin-top:12px;background:#000;color:#fff;border:none;border-radius:12px;padding:10px 14px;font-weight:800;letter-spacing:1px;cursor:pointer}
+.btn:hover{opacity:.9}
+.small{font-size:.95rem}
+details{border:1px solid var(--border);border-radius:14px;padding:12px 14px;background:#fff;margin-top:10px}
+summary{cursor:pointer;font-weight:800}
+.kpi{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.kpi span{background:#000;color:#fff;border-radius:999px;padding:6px 10px;font-weight:800}
+footer{background:#111;color:#fff;text-align:center;padding:16px;margin-top:20px}
+@media(max-width:760px){
+  header h1{font-size:2.1rem}
+}
+/* Top navigation (site-wide) */
+.topnav{
+  position:sticky; top:0; z-index:1000;
+  background:#000; color:#fff;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+  padding:12px 10px;
+}
+.topnav a{
+  color:#fff; text-decoration:none; font-weight:bold;
+  padding:8px 10px; border-radius:10px;
+}
+.topnav a:hover{background:rgba(255,255,255,.15)}
+
+/* Exercise video button */
+.exercise-video-btn{
+  display:inline-block;
+  background:none;
+  color:var(--accent);
+  border:none;
+  border-radius:0;
+  width:16px;
+  height:16px;
+  padding:0;
+  margin-right:6px;
+  font-size:10px;
+  cursor:pointer;
+  text-align:center;
+  line-height:16px;
+  text-decoration:none;
+  vertical-align:middle;
+  transition:all .2s ease;
+}
+.exercise-video-btn:hover{
+  background:none;
+  transform:scale(1.15);
+  opacity:0.8;
+}
+
+/* Exercise video links + modal */
+.exercise-link{color:var(--accent);font-weight:800;text-decoration:underline;cursor:pointer}
+#exerciseModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.82);justify-content:center;align-items:center;z-index:2500;padding:18px}
+#exerciseModal .modal-inner{max-width:920px;width:100%;background:#000;border-radius:16px;position:relative;border:1px solid rgba(255,255,255,.12)}
+#exerciseModal video{width:100%;border-radius:16px;display:block}
+#exerciseModal .modal-close{position:absolute;top:-12px;right:-12px;background:var(--accent);color:#fff;border:none;border-radius:999px;width:40px;height:40px;font-size:18px;font-weight:900;cursor:pointer}
+#exerciseModal .modal-title{position:absolute;left:14px;top:12px;color:#fff;font-weight:900;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.65)}
+
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="muscle.html">Build Muscle</a>
+  <a href="fatloss.html">Lose Fat</a>
+  <a href="bains-plan.html">BAINS Plan</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+
+
+<header>
+  <h1>LOSE FAT</h1>
+  <p>Clear fat-loss training plans (with exercises), meal plans with recipes + macros (estimates), BMI/TDEE calculators, supplements, and lifestyle habits.</p>
+</header>
+
+<main class="container">
+
+<div class="card">
+  <h2>Training plans</h2>
+  <p class="muted">For fat loss, keep lifting to maintain muscle. Add cardio/steps based on recovery.</p>
+
+  <p class="muted small"><strong>Spacing:</strong> For <strong>every plan</strong>, space training days evenly across the week (don’t do all days back-to-back). Example: a 4-day plan should be spread out with rest days in-between.</p>
+
+  <details>
+    <summary>3-Day plan — Full body / Cardio / Full body</summary>
+    <p class="muted small"><strong>Rest:</strong> 60–120 seconds between sets.</p>
+    <div class="grid">
+      <div>
+        <h3>Day 1 — Full Body</h3>
+        <ul>
+          <li>Chest Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/chest%20press.mov','Chest Press')">▶️</a> — 3×12–15</li>
+          <li>Lat Pulldown <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lat%20pulldown.mov','Lat Pulldown')">▶️</a> — 3×12–15</li>
+          <li>Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 3×15–20</li>
+          <li>Bicep Curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Bicep Curls')">▶️</a> — 3×12–15</li>
+          <li>Squats <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/squats.mov','Squats')">▶️</a> — 3×8–10</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 2 — Cardio</h3>
+        <ul>
+          <li>Bike <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/bike.mov','Bike')">▶️</a> — 45 min</li>
+          <li>Steps target — 7k–10k/day</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 3 — Full Body</h3>
+        <ul>
+          <li>Pec Flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/pec%20flies.mov','Pec Flies')">▶️</a> — 3×12–15</li>
+          <li>Seated Cable Row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/seated%20cable%20row.mov','Seated Cable Row')">▶️</a> — 3×12–15</li>
+          <li>Shoulder Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dumbbell%20shoulder%20press.mov','Shoulder Press')">▶️</a> — 3×12–15</li>
+          <li>Romanian Deadlift <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian Deadlift')">▶️</a> — 3×12–15</li>
+          <li>Hanging Leg Raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/hanging%20leg%20raises.mov','Hanging Leg Raises')">▶️</a> — 2×Max</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+<details open>
+    <summary>4-Day plan — Upper / Cardio / Lower / Cardio</summary>
+    <p class="muted small"><strong>Rest:</strong> 60–120 seconds between sets.</p>
+    <div class="grid">
+      <div>
+        <h3>Day 1 — Upper</h3>
+        <ul>
+          <li>Bench Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/bench%20press.mov','Bench Press')">▶️</a> — 3×12–15</li>
+          <li>Lat Pulldown <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lat%20pulldown.mov','Lat Pulldown')">▶️</a> — 3×12–15</li>
+          <li>Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 3×15–20</li>
+          <li>Barbell Curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Barbell Curls')">▶️</a> — 3×15–20</li>
+          <li>Tricep Pushdown <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/tricep%20pushdowns.mov','Tricep Pushdown')">▶️</a> — 3×12–15</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 2 — Cardio</h3>
+        <ul>
+          <li>Stepper <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/stepper.mov','Stepper')">▶️</a> — 30 min (low level)</li>
+          <li>Steps target — 7k–10k/day</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 3 — Lower</h3>
+        <ul>
+          <li>Deadlift <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/deadlift.mov','Deadlift')">▶️</a> — 4×8–10</li>
+          <li>Leg Extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20extensions.mov','Leg Extensions')">▶️</a> — 3×15–20</li>
+          <li>Romanian Deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian Deadlifts')">▶️</a> — 3×15–20</li>
+          <li>Leg Raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20raises.mov','Leg Raises')">▶️</a> — 3×Max</li>
+          <li>Plank <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/plank.mov','Plank')">▶️</a> — 3×45–60s</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 4 — Cardio</h3>
+        <ul>
+          <li>Incline Walk <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/walk:incline%20walk.mov','Incline Walk')">▶️</a> — 30 min</li>
+          <li>Stretching / Mobility — 10 min</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+<details>
+    <summary>5-Day plan — Lifting focus + cardio</summary>
+    <p class="muted small"><strong>Rest:</strong> 60–120 seconds between sets.</p>
+    <div class="grid">
+      <div>
+        <h3>Day 1 — Compound lifting</h3>
+        <ul>
+          <li>Squats <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/squats.mov','Squats')">▶️</a> — 3×6–8</li>
+          <li>Bench Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/bench%20press.mov','Bench Press')">▶️</a> — 3×6–8</li>
+          <li>Deadlift <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/deadlift.mov','Deadlift')">▶️</a> — 3×6–8</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 2 — Cardio / Steps</h3>
+        <ul>
+          <li>Bike <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/bike.mov','Bike')">▶️</a> — 30–45 min</li>
+          <li>Plank <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/plank.mov','Plank')">▶️</a> — 3×45–60s</li>
+          <li>Steps target — 7k–10k/day</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 3 — Full body</h3>
+        <ul>
+          <li>Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 3×12–15</li>
+          <li>Seated Cable Row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/seated%20cable%20row.mov','Seated Cable Row')">▶️</a> — 3×12–15</li>
+          <li>Pec Flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/pec%20flies.mov','Pec Flies')">▶️</a> — 3×12–15</li>
+          <li>Leg Extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20extensions.mov','Leg Extensions')">▶️</a> — 3×12–15</li>
+          <li>Romanian Deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian Deadlifts')">▶️</a> — 3×12–15</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 4 — Cardio</h3>
+        <ul>
+          <li>Incline Walk <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/walk:incline%20walk.mov','Incline Walk')">▶️</a> — 30 min</li>
+          <li>Optional: finish with 15 min run</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Day 5 — Upper body</h3>
+        <ul>
+          <li>Dumbbell Shoulder Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dumbbell%20shoulder%20press.mov','Dumbbell Shoulder Press')">▶️</a> — 2×12–15</li>
+          <li>Barbell Curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Barbell Curls')">▶️</a> — 2×12–15</li>
+          <li>Tricep Pushdowns <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/tricep%20pushdowns.mov','Tricep Pushdowns')">▶️</a> — 2×12–15</li>
+          <li>Upper Cable Flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/upper%20cable%20flies.mov','Upper Cable Flies')">▶️</a> — 2×12–15</li>
+          <li>Lat Pulldown <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lat%20pulldown.mov','Lat Pulldown')">▶️</a> — 2×12–15</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+<details>
+  <summary>6-Day plan — Push / Cardio / Pull / Cardio / Legs / Cardio</summary>
+  <p class="muted small"><strong>Rest:</strong> 60–120 seconds between sets.</p>
+  <div class="grid">
+    <div>
+      <h3>Day 1 — Push</h3>
+      <ul>
+        <li>Chest Press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/chest%20press.mov','Chest Press')">▶️</a> — 3×12–15</li>
+          <li>Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 3×15–20</li>
+          <li>Tricep Extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/overhead%20extensions.mov','Tricep Extensions')">▶️</a> — 3×12–15</li>
+          <li>Chest Dips <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dips.mov','Chest Dips')">▶️</a> — 3×Max</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Day 2 — Cardio</h3>
+      <ul><li>Running <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/running.mov','Running')">▶️</a> — 30 min</li></ul>
+    </div>
+    <div>
+      <h3>Day 3 — Pull</h3>
+      <ul>
+        <li>Pull-ups <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/pull%20ups.mov','Pull-ups')">▶️</a> — 3×Max</li>
+        <li>Seated Cable Row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/seated%20cable%20row.mov','Seated Cable Row')">▶️</a> — 3×12–15</li>
+        <li>Rear Delt Flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/rear%20delt%20flies.mov','Rear Delt Flies')">▶️</a> — 3×12–15</li>
+          <li>Barbell Curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Barbell Curls')">▶️</a> — 3×12–15</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Day 4 — Cardio</h3>
+      <ul><li>Run <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/running.mov','Run')">▶️</a> — 30 min</li></ul>
+    </div>
+    <div>
+      <h3>Day 5 — Legs</h3>
+      <ul>
+        <li>Squats <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/squats.mov','Squats')">▶️</a> — 3×6–8</li>
+        <li>Romanian Deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian Deadlifts')">▶️</a> — 3×12–15</li>
+        <li>Leg Extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20extensions.mov','Leg Extensions')">▶️</a> — 3×12–15</li>
+        <li>Hanging Leg Raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/hanging%20leg%20raises.mov','Hanging Leg Raises')">▶️</a> — 3×Max</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Day 6 — Cardio</h3>
+      <ul><li>Stepper <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/stepper.mov','Stepper')">▶️</a> — 30 min</li></ul>
+    </div>
+  </div>
+</details>
+
+
+<div class="card">
+  <h2>BMI + Calorie calculators</h2>
+  <p class="muted">Use these estimates to set calories. If you don’t lose ~0.25–1.0% bodyweight per week, reduce by ~150–200 calories or add steps.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>BMI</h3>
+      <label>Height (cm)</label>
+      <input id="bmiH" type="number" inputmode="numeric" />
+      <label>Weight (kg)</label>
+      <input id="bmiW" type="number" inputmode="numeric" />
+      <button class="btn" onclick="calcBMI()">CALCULATE BMI</button>
+      <p id="bmiRes" class="muted"></p>
+    </div>
+
+    <div class="card">
+      <h3>Daily Calories (TDEE)</h3>
+      <label>Sex</label>
+      <select id="sex">
+        <option value="m">Male</option>
+        <option value="f">Female</option>
+      </select>
+      <label>Age</label>
+      <input id="age" type="number" inputmode="numeric" />
+      <label>Height (cm)</label>
+      <input id="height" type="number" inputmode="numeric" />
+      <label>Weight (kg)</label>
+      <input id="weight" type="number" inputmode="numeric" />
+      <label>Activity level</label>
+      <select id="act">
+        <option value="1.2">Sedentary</option>
+        <option value="1.375">Lightly active (1–3 days/wk)</option>
+        <option value="1.55" selected>Moderately active (3–5 days/wk)</option>
+        <option value="1.725">Very active (6–7 days/wk)</option>
+        <option value="1.9">Extremely active</option>
+      </select>
+      <button class="btn" onclick="calcTDEE()">CALCULATE TDEE</button>
+      <p id="tdeeRes" class="muted"></p>
+
+      <div class="kpi">
+        <span>Fat loss: −250–500 kcal</span>
+        <span>Protein: 1.8–2.4 g/kg</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Fat-loss diet plans (with recipes + macros)</h2>
+  <p class="muted small">Macros are <strong>estimates</strong> for common portions. If you want exact numbers, weigh ingredients and check the labels you use.</p>
+
+  <details open>
+    <summary>Plan A — “High Protein, Easy” (4 meals/day)</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Meal 1: Egg + Veg Breakfast</h3>
+        <p class="muted small"><strong>Est.:</strong> 420 kcal • P 32g • C 28g • F 18g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>3 eggs</li>
+          <li>150g mixed vegetables (peppers/onion/spinach)</li>
+          <li>2 slices wholegrain toast</li>
+          <li>5g olive oil / spray</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook veg in a pan (oil/spray).</li>
+          <li>Scramble eggs and mix with veg.</li>
+          <li>Serve with toast.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 2: Turkey Salad Bowl</h3>
+        <p class="muted small"><strong>Est.:</strong> 520 kcal • P 45g • C 35g • F 22g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>180g turkey breast (or chicken)</li>
+          <li>Big salad (lettuce, cucumber, tomato)</li>
+          <li>150g potatoes OR 1 wrap</li>
+          <li>10g olive oil + lemon</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook turkey with seasoning.</li>
+          <li>Combine salad + carbs choice.</li>
+          <li>Top with turkey, drizzle oil + lemon.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 3: Lean Beef Stir Fry</h3>
+        <p class="muted small"><strong>Est.:</strong> 650 kcal • P 50g • C 70g • F 18g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>170g lean beef strips (or tofu)</li>
+          <li>250g cooked rice</li>
+          <li>250g stir-fry veg mix</li>
+          <li>15ml low-cal soy sauce</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook beef in hot pan.</li>
+          <li>Add veg + soy sauce and stir fry.</li>
+          <li>Serve with rice.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 4: Greek Yogurt + Berries</h3>
+        <p class="muted small"><strong>Est.:</strong> 280 kcal • P 25g • C 30g • F 5g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>250g 0% Greek yogurt</li>
+          <li>150g berries</li>
+          <li>10g honey (optional)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Mix yogurt + berries.</li>
+          <li>Add honey if desired.</li>
+        </ol>
+      </div>
+    </div>
+  </details>
+
+  <details>
+    <summary>Plan B — “Low-Cal, High Volume” (bigger plates)</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Meal 1: Protein Oat Bowl (lighter)</h3>
+        <p class="muted small"><strong>Est.:</strong> 430 kcal • P 38g • C 55g • F 8g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>60g oats</li>
+          <li>250ml skim/low-fat milk</li>
+          <li>1 scoop whey</li>
+          <li>1 apple or berries</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook oats with milk.</li>
+          <li>Stir in whey after cooking.</li>
+          <li>Top with fruit.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 2: Tuna Wrap + Salad</h3>
+        <p class="muted small"><strong>Est.:</strong> 450 kcal • P 40g • C 45g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>1 large wholegrain wrap</li>
+          <li>1 can tuna (in water)</li>
+          <li>Light mayo or yogurt (20g)</li>
+          <li>Salad (lettuce/tomato)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Mix tuna + light mayo/yogurt.</li>
+          <li>Fill wrap with tuna + salad.</li>
+          <li>Serve with extra salad on the side.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 3: Chicken + Veg Tray Bake</h3>
+        <p class="muted small"><strong>Est.:</strong> 560 kcal • P 55g • C 55g • F 14g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>200g chicken breast</li>
+          <li>300g potatoes (or sweet potato)</li>
+          <li>250g mixed vegetables</li>
+          <li>10g olive oil + seasoning</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Chop potatoes + veg, season, add oil.</li>
+          <li>Bake 200°C for ~30–40 min.</li>
+          <li>Add chicken for the last ~20 min (until cooked).</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Meal 4: Cottage Cheese Bowl</h3>
+        <p class="muted small"><strong>Est.:</strong> 320 kcal • P 30g • C 25g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>250g cottage cheese</li>
+          <li>1 piece fruit (apple/berries)</li>
+          <li>Cinnamon (optional)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Mix cottage cheese + fruit.</li>
+          <li>Add cinnamon if you like.</li>
+        </ol>
+      </div>
+    </div>
+  </details>
+
+  
+  <details>
+    <summary>Plan C — “Mediterranean lean” (4 meals/day)</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Meal 1: Greek yogurt + oats</h3>
+        <p class="muted small"><strong>Est.:</strong> 430 kcal • P 35g • C 52g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>250g 0% Greek yogurt</li>
+          <li>40g oats</li>
+          <li>150g berries</li>
+          <li>10g honey (optional)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Mix yogurt + oats.</li>
+          <li>Top with berries and honey.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 2: Chicken salad pita</h3>
+        <p class="muted small"><strong>Est.:</strong> 520 kcal • P 45g • C 55g • F 14g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>180g chicken breast</li>
+          <li>1 pita bread</li>
+          <li>Big salad (lettuce, cucumber, tomato)</li>
+          <li>15g light mayo or yogurt</li>
+          <li>Lemon + seasoning</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook chicken, slice.</li>
+          <li>Mix with yogurt/mayo + seasoning.</li>
+          <li>Fill pita with chicken + salad.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 3: Salmon + potatoes</h3>
+        <p class="muted small"><strong>Est.:</strong> 640 kcal • P 45g • C 55g • F 26g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>150g salmon</li>
+          <li>300g potatoes</li>
+          <li>200g veg</li>
+          <li>Salt/pepper + lemon</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Bake salmon ~12–15 min at 200°C.</li>
+          <li>Boil/air-fry potatoes.</li>
+          <li>Serve with veg + lemon.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 4: Cottage cheese bowl</h3>
+        <p class="muted small"><strong>Est.:</strong> 320 kcal • P 30g • C 25g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>250g cottage cheese</li>
+          <li>1 piece fruit (apple/berries)</li>
+          <li>Cinnamon (optional)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Combine in a bowl and eat.</li>
+        </ol>
+      </div>
+    </div>
+  </details>
+
+  <details>
+    <summary>Plan D — “Budget cut” (4 meals/day)</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Meal 1: Egg + veg scramble</h3>
+        <p class="muted small"><strong>Est.:</strong> 380 kcal • P 28g • C 22g • F 18g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>3 eggs</li>
+          <li>200g mixed veg (frozen is fine)</li>
+          <li>1 slice wholegrain toast</li>
+          <li>5g olive oil / spray</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Cook veg in pan with oil/spray.</li>
+          <li>Add eggs and scramble.</li>
+          <li>Serve with toast.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 2: Tuna wrap</h3>
+        <p class="muted small"><strong>Est.:</strong> 450 kcal • P 40g • C 45g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>1 wholegrain wrap</li>
+          <li>1 can tuna (water)</li>
+          <li>20g light mayo or yogurt</li>
+          <li>Salad (lettuce/tomato)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Mix tuna + mayo/yogurt.</li>
+          <li>Fill wrap with tuna + salad.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 3: Turkey rice + veg</h3>
+        <p class="muted small"><strong>Est.:</strong> 560 kcal • P 50g • C 70g • F 10g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>200g turkey mince (lean)</li>
+          <li>250g cooked rice</li>
+          <li>250g veg</li>
+          <li>Tomato passata + spices</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Brown turkey mince with spices.</li>
+          <li>Add passata, simmer 5–10 min.</li>
+          <li>Serve with rice + veg.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Meal 4: Protein shake</h3>
+        <p class="muted small"><strong>Est.:</strong> 240 kcal • P 30g • C 18g • F 4g</p>
+        <strong>Ingredients</strong>
+        <ul>
+          <li>1 scoop whey</li>
+          <li>300ml skim/low-fat milk (or water)</li>
+          <li>Ice (optional)</li>
+        </ul>
+        <strong>Method</strong>
+        <ol>
+          <li>Shake/blend until smooth.</li>
+        </ol>
+      </div>
+    </div>
+  </details>
+
+<div class="card">
+    <h3>Easy rules (so you don’t overthink)</h3>
+    <ul>
+      <li><strong>Protein every meal:</strong> chicken, turkey, fish, eggs, yogurt, beans.</li>
+      <li><strong>High volume foods:</strong> veg, potatoes, fruit, soups.</li>
+      <li><strong>Liquid calories:</strong> keep them low (they don’t fill you up).</li>
+      <li><strong>80/20:</strong> mostly whole foods, some treats—so you can stick to it.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Supplements for fat loss (simple + safe)</h2>
+  <ul>
+    <li><strong>Protein powder:</strong> helps you hit protein targets with fewer calories.</li>
+    <li><strong>Caffeine:</strong> can boost energy and training performance (don’t take late).</li>
+    <li><strong>Creatine:</strong> helps keep strength while dieting (optional).</li>
+    <li><strong>Fiber supplement:</strong> optional if your diet is low in fiber (start small).</li>
+  </ul>
+  <p class="muted small">There is no magic fat-loss pill. The “best supplement” is consistency with calories and steps.</p>
+</div>
+
+<div class="card">
+  <h2>Lifestyle habits that make fat loss easier</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Sleep</h3>
+      <ul>
+        <li>7–9 hours nightly</li>
+        <li>Better sleep = better hunger control</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Steps</h3>
+      <ul>
+        <li>Aim 7k–12k/day</li>
+        <li>Walk after meals (10 min)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Stress control</h3>
+      <ul>
+        <li>High stress increases cravings</li>
+        <li>Use walks, routines, downtime</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Tracking</h3>
+      <ul>
+        <li>Weigh 3–7×/week and track the average</li>
+        <li>Track calories for 2–4 weeks if stuck</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Progress checklist</h2>
+  <ul>
+    <li>Bodyweight: aim for −0.25–1.0% per week (steady is best).</li>
+    <li>Strength: try to maintain most lifts (small drops are normal).</li>
+    <li>Hunger: if it’s extreme, increase protein/fiber or reduce deficit.</li>
+    <li>Energy: if you’re exhausted, add rest or lower cardio.</li>
+  </ul>
+</div>
+
+</main>
+
+<footer>© BAIN FITNESS</footer>
+
+<script>
+function calcBMI(){
+  const h = Number(document.getElementById('bmiH').value)/100;
+  const w = Number(document.getElementById('bmiW').value);
+  const out = document.getElementById('bmiRes');
+  if(h>0 && w>0){
+    const bmi = (w/(h*h)).toFixed(1);
+    const b = Number(bmi);
+    let cat='';
+    if(b < 18.5) cat='Underweight';
+    else if(b < 25) cat='Healthy weight';
+    else if(b < 30) cat='Overweight';
+    else cat='Obese';
+    out.textContent = `BMI: ${bmi} (${cat})`;
+  } else out.textContent = 'Please enter valid height and weight.';
+}
+function calcTDEE(){
+  const sex = document.getElementById('sex').value;
+  const a = Number(document.getElementById('age').value);
+  const h = Number(document.getElementById('height').value);
+  const w = Number(document.getElementById('weight').value);
+  const mult = Number(document.getElementById('act').value);
+  const out = document.getElementById('tdeeRes');
+  if(a>0 && h>0 && w>0 && mult>0){
+    const bmr = (10*w + 6.25*h - 5*a + (sex==='m' ? 5 : -161));
+    const tdee = Math.round(bmr * mult);
+    out.textContent = `Estimated BMR: ${Math.round(bmr)} kcal/day • Estimated TDEE: ${tdee} kcal/day`;
+  } else out.textContent = 'Please enter valid values for sex, age, height, weight, and activity.';
+}
+</script>
+
+
+<!-- Exercise Video Modal -->
+<div id="exerciseModal" aria-hidden="true">
+  <div class="modal-inner">
+    <div class="modal-title" id="exerciseModalTitle">Exercise video</div>
+    <button class="modal-close" onclick="closeExerciseVideo()" aria-label="Close">✕</button>
+    <video id="exerciseVideo" controls>
+      <source id="exerciseVideoSrc" src="videos%20for%20website/lateral%20raises.mov" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<script>
+function openExerciseVideo(src, title){
+  var modal = document.getElementById('exerciseModal');
+  var video = document.getElementById('exerciseVideo');
+  var source = document.getElementById('exerciseVideoSrc');
+  var t = document.getElementById('exerciseModalTitle');
+  source.src = src;
+  t.textContent = title || 'Exercise video';
+  video.load();
+  modal.style.display = 'flex';
+  modal.setAttribute('aria-hidden','false');
+  // Try autoplay (may be blocked on some browsers unless user interacted)
+  try{ video.play(); }catch(e){}
+}
+function closeExerciseVideo(){
+  var modal = document.getElementById('exerciseModal');
+  var video = document.getElementById('exerciseVideo');
+  try{ video.pause(); video.currentTime = 0; }catch(e){}
+  modal.style.display = 'none';
+  modal.setAttribute('aria-hidden','true');
+}
+// Close when clicking backdrop
+document.addEventListener('click', function(e){
+  var modal = document.getElementById('exerciseModal');
+  if(!modal) return;
+  if(e.target === modal){ closeExerciseVideo(); }
+});
+// Close on Escape
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){ closeExerciseVideo(); }
+});
+</script>
+
+</body>
+</html>

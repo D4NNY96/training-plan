@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact | BAIN FITNESS</title>
+
+<style>
+:root{
+  --bg:#f4f6f8; --text:#222; --card:#ffffff; --muted:#5b6470;
+  --border:#d7dbe0; --accent:#27ae60;
+}
+body{
+  margin:0;font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;
+}
+nav{
+  background:#000;color:#fff;
+  display:flex;justify-content:center;gap:10px;
+  padding:12px;
+}
+nav a{
+  color:#fff;text-decoration:none;font-weight:bold;
+  padding:8px 10px;border-radius:10px;
+}
+nav a:hover{background:rgba(255,255,255,.15)}
+header{
+  background:#000;color:#fff;
+  padding:70px 20px;text-align:center;
+}
+.container{max-width:900px;margin:auto;padding:30px}
+.card{
+  background:var(--card);border:1px solid var(--border);
+  padding:25px;border-radius:16px;
+}
+label{font-weight:bold}
+input,textarea{
+  width:100%;max-width:700px;
+  padding:10px;border-radius:10px;
+  border:1px solid var(--border);
+}
+button{
+  padding:10px 16px;border:none;border-radius:10px;
+  background:var(--accent);color:#fff;
+  font-weight:bold;cursor:pointer;
+}
+footer{
+  background:#111;color:#fff;
+  text-align:center;padding:16px;margin-top:40px;
+}
+/* Top navigation (site-wide) */
+.topnav{
+  position:sticky; top:0; z-index:1000;
+  background:#000; color:#fff;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+  padding:12px 10px;
+}
+.topnav a{
+  color:#fff; text-decoration:none; font-weight:bold;
+  padding:8px 10px; border-radius:10px;
+}
+.topnav a:hover{background:rgba(255,255,255,.15)}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="muscle.html">Build Muscle</a>
+  <a href="fatloss.html">Lose Fat</a>
+  <a href="bains-plan.html">BAINS Plan</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+
+
+
+
+<header>
+  <h1>Contact</h1>
+  <p>Get in touch with BAIN FITNESS</p>
+</header>
+
+<main class="container">
+  <div class="card">
+    <p>If you have questions about training, nutrition, or the programs on this site, you can use the contact form below.</p>
+    <hr/>
+
+    <form onsubmit="event.preventDefault(); alert('Message sent (demo).');">
+      <label>Name</label><br/>
+      <input placeholder="Your name" /><br/><br/>
+
+      <label>Email</label><br/>
+      <input type="email" placeholder="Your email" /><br/><br/>
+
+      <label>Message</label><br/>
+      <textarea rows="6" placeholder="Your message"></textarea><br/><br/>
+
+      <button>Send Message</button>
+    </form>
+  </div>
+</main>
+
+<footer>© BAIN FITNESS</footer>
+
+</body>
+</html>

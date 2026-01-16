@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BAIN'S Program | BAIN FITNESS</title>
+<style>
+:root{--bg:#f4f6f8;--text:#222;--card:#fff;--muted:#5b6470;--border:#d7dbe0;--black:#000;--accent:#27ae60}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:#000;color:#fff;padding:70px 18px;text-align:center}
+header h1{margin:0;font-size:2.6rem;letter-spacing:2px}
+header p{margin:10px auto 0;max-width:900px;opacity:.85;letter-spacing:1px}
+.container{max-width:1100px;margin:auto;padding:22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 18px;margin:16px 0}
+h2{margin:0 0 10px}
+h3{margin:14px 0 8px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+table{width:100%;border-collapse:collapse;margin-top:10px;border:1px solid var(--border);border-radius:14px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:#000;color:#fff;text-align:left}
+ul{margin:8px 0 0 18px}
+ol{margin:8px 0 0 18px}
+.badge{display:inline-block;background:rgba(39,174,96,.12);color:var(--accent);padding:4px 10px;border-radius:999px;font-weight:700}
+hr{border:none;border-top:1px solid var(--border);margin:14px 0}
+details{border:1px solid var(--border);border-radius:14px;padding:12px 14px;background:#fff;margin-top:10px}
+summary{cursor:pointer;font-weight:800}
+footer{background:#111;color:#fff;text-align:center;padding:16px;margin-top:20px}
+.small{font-size:.95rem}
+@media(max-width:760px){header h1{font-size:2.1rem}}
+
+table td{line-height:1.55}
+table tbody tr:hover{background:#fafafa}
+/* Top navigation (site-wide) */
+.topnav{
+  position:sticky; top:0; z-index:1000;
+  background:#000; color:#fff;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+  padding:12px 10px;
+}
+.topnav a{
+  color:#fff; text-decoration:none; font-weight:bold;
+  padding:8px 10px; border-radius:10px;
+}
+.topnav a:hover{background:rgba(255,255,255,.15)}
+
+/* Exercise video button */
+.exercise-video-btn{
+  display:inline-block;
+  background:none;
+  color:var(--accent);
+  border:none;
+  border-radius:0;
+  width:16px;
+  height:16px;
+  padding:0;
+  margin-right:6px;
+  font-size:10px;
+  cursor:pointer;
+  text-align:center;
+  line-height:16px;
+  text-decoration:none;
+  vertical-align:middle;
+  transition:all .2s ease;
+}
+.exercise-video-btn:hover{
+  background:none;
+  transform:scale(1.15);
+  opacity:0.8;
+}
+
+/* Exercise video links + modal */
+.exercise-link{color:var(--accent);font-weight:800;text-decoration:underline;cursor:pointer}
+#exerciseModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.82);justify-content:center;align-items:center;z-index:2500;padding:18px}
+#exerciseModal .modal-inner{max-width:920px;width:100%;background:#000;border-radius:16px;position:relative;border:1px solid rgba(255,255,255,.12)}
+#exerciseModal video{width:100%;border-radius:16px;display:block}
+#exerciseModal .modal-close{position:absolute;top:-12px;right:-12px;background:var(--accent);color:#fff;border:none;border-radius:999px;width:40px;height:40px;font-size:18px;font-weight:900;cursor:pointer}
+#exerciseModal .modal-title{position:absolute;left:14px;top:12px;color:#fff;font-weight:900;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.65)}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="muscle.html">Build Muscle</a>
+  <a href="fatloss.html">Lose Fat</a>
+  <a href="bains-plan.html">BAINS Plan</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+
+
+<header>
+  <h1>BAIN'S WORKOUT PROGRAM</h1>
+  <p>Week 1 + Week 2 workouts, plus Bain’s favourite meal plans — with supplements, sleep, recovery, and lifestyle habits.</p>
+</header>
+
+<main class="container">
+
+<div class="card">
+
+  <span class="badge">How to use</span>
+  <h2>Simple instructions</h2>
+  <ul>
+    <li>Run <strong>Week 1</strong>, then <strong>Week 2</strong>, then repeat back to Week 1.</li>
+    <li>Use weights that challenge you while keeping good form.</li>
+    <li>Rest 60–120 seconds between sets (heavier sets may need longer).</li>
+    <li>Try to add a small amount of weight or 1–2 reps each time you repeat the week.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Training plan</h2>
+  <p class="muted">This is written exactly as provided. Supersets mean you do the first exercise then the second with minimal rest.</p>
+
+  <details open>
+    <summary>Week 1</summary>
+<div class="card">
+
+    <table>
+      <thead><tr><th>Day</th><th>Focus</th><th>Exercises</th></tr></thead>
+      <tbody>
+        <tr><td>Day 1</td><td>Chest</td><td>
+          Incline dumbbell press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/incline%20dumbbell%20press.mov','Incline dumbbell press')">▶️</a> — 4×8–12<br>
+          Pec flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/pec%20flies.mov','Pec flies')">▶️</a> — 4×8–12<br>
+          Dips <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dips.mov','Dips')">▶️</a> — 4×AMRAP
+        </td></tr>
+        <tr><td>Day 2</td><td>Back</td><td>
+          Lat Pulldown <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lat%20pulldown.mov','Lat Pulldown')">▶️</a> — 4×8–12<br>
+          Single arm row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/single%20arm%20row.mov','Single arm row')">▶️</a> — 4×8–12<br>
+          T-bar row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/t%20bar%20row.mov','T-bar row')">▶️</a> — 4×8–12
+        </td></tr>
+        <tr><td>Day 3</td><td>Shoulders &amp; Arms</td><td>
+          Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 4×12–15<br>
+          Rear delt flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/rear%20delt%20flies.mov','Rear delt flies')">▶️</a> — 4×8–12<br>
+          Shoulder press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dumbbell%20shoulder%20press.mov','Shoulder press')">▶️</a> — 4×8–12<br>
+          Pushdowns <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/tricep%20pushdowns.mov','Pushdowns')">▶️</a> → Overhead extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/overhead%20extensions.mov','Overhead extensions')">▶️</a> (superset) — 3×12–15<br>
+          Barbell curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Barbell curls')">▶️</a> → Hammer curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/hammmer%20curls.mov','Hammer curls')">▶️</a> (superset) — 3×12–15
+        </td></tr>
+        <tr><td>Day 4</td><td>Legs</td><td>
+          Leg extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20extensions.mov','Leg extensions')">▶️</a> — 4×12–15<br>
+          Romanian deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian deadlifts')">▶️</a> — 4×12–15<br>
+          Squats <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/squats.mov','Squats')">▶️</a> — 3×4–6<br>
+          Deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/deadlift.mov','Deadlifts')">▶️</a> — 3×4–6
+        </td></tr>
+      </tbody>
+    </table>
+        
+<p class="muted small"><strong>Notes:</strong> Rest 60–120s. Keep form strict. Supersets: do exercise A then B with minimal rest.</p>
+</div>
+</details>
+
+  <details>
+    <summary>Week 2</summary>
+<div class="card">
+
+    <table>
+      <thead><tr><th>Day</th><th>Focus</th><th>Exercises</th></tr></thead>
+      <tbody>
+        <tr><td>Day 1</td><td>Chest</td><td>
+          Upper cable flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/upper%20cable%20flies.mov','Upper cable flies')">▶️</a> — 4×8–12<br>
+          Chest press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/chest%20press.mov','Chest press')">▶️</a> — 4×8–12<br>
+          Lower cable flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lower%20cable%20flies.mov','Lower cable flies')">▶️</a> — 4×8–12
+        </td></tr>
+        <tr><td>Day 2</td><td>Back</td><td>
+          Pull ups <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/pull%20ups.mov','Pull ups')">▶️</a> — 4×8–12<br>
+          Single arm row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/single%20arm%20row.mov','Single arm row')">▶️</a> — 4×8–12<br>
+          Bent over row <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/bent%20over%20row.mov','Bent over row')">▶️</a> — 4×8–12
+        </td></tr>
+        <tr><td>Day 3</td><td>Shoulders &amp; Arms</td><td>
+          Lateral raises <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/lateral%20raises.mov','Lateral raises')">▶️</a> — 4×12–15<br>
+          Rear delt flies <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/rear%20delt%20flies.mov','Rear delt flies')">▶️</a> — 4×8–12<br>
+          Shoulder press <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/dumbbell%20shoulder%20press.mov','Shoulder press')">▶️</a> — 4×8–12<br>
+          Pushdowns <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/tricep%20pushdowns.mov','Pushdowns')">▶️</a> → Overhead extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/overhead%20extensions.mov','Overhead extensions')">▶️</a> (superset) — 3×12–15<br>
+          Barbell curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/barbell%20curls.mov','Barbell curls')">▶️</a> → Hammer curls <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/hammmer%20curls.mov','Hammer curls')">▶️</a> (superset) — 3×12–15
+        </td></tr>
+        <tr><td>Day 4</td><td>Legs</td><td>
+          Leg extensions <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/leg%20extensions.mov','Leg extensions')">▶️</a> — 4×12–15<br>
+          Romanian deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/romanian%20deadlift.mov','Romanian deadlifts')">▶️</a> — 4×12–15<br>
+          Squats <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/squats.mov','Squats')">▶️</a> — 3×4–6<br>
+          Deadlifts <a class="exercise-video-btn" href="javascript:void(0)" onclick="openExerciseVideo('videos%20for%20website/deadlift.mov','Deadlifts')">▶️</a> — 3×4–6
+        </td></tr>
+      </tbody>
+    </table>
+        
+<p class="muted small"><strong>Notes:</strong> Rest 60–120s. Use similar weights to Week 1 if possible and aim for small improvements over time.</p>
+</div>
+</details>
+
+  
+</div>
+
+<div class="card">
+  <h2>BAIN'S FAVOURITE MEAL PLANS</h2>
+  <p class="muted">These are Bain’s exact meal plan ideas. If you’re trying to build muscle, eating enough total calories matters most.</p>
+
+  <details open>
+    <summary>Meal plan 1</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Breakfast</h3>
+        
+<p><strong>Weetabix with milk and honey</strong></p>
+<strong>Ingredients</strong>
+<ul><li>2–4 Weetabix biscuits</li><li>250–350ml milk (any)</li><li>1–2 tsp honey</li><li>Optional: banana or berries</li></ul>
+<strong>Instructions</strong>
+<ol><li>Add Weetabix to a bowl.</li><li>Pour milk over the top.</li><li>Drizzle honey.</li><li>Add fruit if you want extra calories or fibre.</li></ol>
+</div>
+      <div class="card">
+        <h3>Lunch</h3>
+        
+<p><strong>Ham and cheese omelette with beans</strong></p>
+<strong>Ingredients</strong>
+<ul><li>3 eggs</li><li>2–3 slices ham (or 80–100g)</li><li>30–40g cheese</li><li>1 can baked beans</li><li>Salt/pepper</li><li>Optional: spinach</li></ul>
+<strong>Instructions</strong>
+<ol><li>Whisk eggs with salt and pepper.</li><li>Cook eggs in a pan on medium heat.</li><li>Add ham and cheese (and spinach if using).</li><li>Fold omelette.</li><li>Heat beans and serve on the side.</li></ol>
+</div>
+      <div class="card">
+        <h3>Dinner</h3>
+        
+<p><strong>Spaghetti bolognese</strong></p>
+<strong>Ingredients</strong>
+<ul><li>120g dry spaghetti</li><li>150–200g mince</li><li>1 jar/can tomato sauce</li><li>1 onion (optional)</li><li>Garlic/Italian seasoning</li><li>Optional: parmesan</li></ul>
+<strong>Instructions</strong>
+<ol><li>Cook spaghetti following the packet.</li><li>Brown mince in a pan (add onion/garlic if using).</li><li>Add tomato sauce and seasoning; simmer 5–10 minutes.</li><li>Serve sauce over spaghetti.</li><li>Top with parmesan if desired.</li></ol>
+</div>
+    </div>
+  </details>
+
+  <details>
+    <summary>Meal plan 2</summary>
+    <div class="grid">
+      <div class="card">
+        <h3>Breakfast</h3>
+        
+<p><strong>Greek yoghurt with honey and berries</strong></p>
+<strong>Ingredients</strong>
+<ul><li>250–300g Greek yoghurt</li><li>1–2 tsp honey</li><li>100–150g berries</li><li>Optional: granola for extra calories</li></ul>
+<strong>Instructions</strong>
+<ol><li>Add yoghurt to a bowl.</li><li>Top with berries.</li><li>Drizzle honey.</li><li>Add granola if you need more calories.</li></ol>
+</div>
+      <div class="card">
+        <h3>Lunch</h3>
+        
+<p><strong>Ham and cheese bagel</strong></p>
+<strong>Ingredients</strong>
+<ul><li>1 bagel</li><li>2–3 slices ham</li><li>1–2 slices cheese</li><li>Optional: butter or mayo</li></ul>
+<strong>Instructions</strong>
+<ol><li>Slice bagel and toast lightly.</li><li>Add ham and cheese.</li><li>Optional: add butter/mayo for extra calories.</li><li>Eat with fruit or crisps if you need more.</li></ol>
+</div>
+      <div class="card">
+        <h3>Dinner</h3>
+        
+<p><strong>Chicken, rice and broccoli</strong></p>
+<strong>Ingredients</strong>
+<ul><li>180–220g chicken breast</li><li>250g cooked rice</li><li>150–250g broccoli</li><li>Salt/pepper</li><li>Optional: soy sauce or peri-peri seasoning</li></ul>
+<strong>Instructions</strong>
+<ol><li>Cook chicken (pan/air fryer/grill) until fully cooked.</li><li>Cook rice (or use microwavable).</li><li>Steam/boil broccoli.</li><li>Combine and season; add sauce if desired.</li></ol>
+</div>
+    </div>
+  </details>
+
+  <div class="card">
+    <h3>Extra meals Bain loves (not a plan)</h3>
+    <ul>
+      <li>Steak pie and chips</li>
+      <li>Margherita pizza</li>
+      <li>Beef burger and chips</li>
+      <li>Steak and chips</li>
+      <li>English roast dinner</li>
+    </ul>
+    <p class="muted small"><strong>Note:</strong> Bain doesn’t eat these every day, but higher-calorie meals can help when you’re trying to gain weight and build muscle.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Supplements (optional, but useful)</h2>
+  <ul>
+    <li><strong>Protein powder (whey):</strong> helps you hit your protein target if you struggle with food.</li>
+    <li><strong>Creatine monohydrate:</strong> 3–5g daily. Helps strength, training performance, and muscle gain.</li>
+    <li><strong>Caffeine:</strong> optional pre-workout boost (avoid late use so you can sleep).</li>
+    <li><strong>Vitamin D / Fish oil:</strong> useful if diet/sun exposure is low (optional).</li>
+  </ul>
+  <p class="muted small"><strong>Note:</strong> Bain doesn’t take all of these supplements — they’re optional tools, not requirements.</p>
+<p class="muted small">Supplements help a bit. Consistency with training, food, and sleep helps the most.</p>
+</div>
+
+<div class="card">
+  <h2>Sleep & recovery</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Sleep targets</h3>
+      <ul>
+        <li>7–9 hours per night</li>
+        <li>Same sleep/wake time most days</li>
+        <li>Cool, dark room</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Recovery habits</h3>
+      <ul>
+        <li>1–2 rest days each week</li>
+        <li>Light walking helps soreness</li>
+        <li>Stretch tight areas after training</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Signs you need more rest</h3>
+      <ul>
+        <li>Constant soreness</li>
+        <li>Performance going down</li>
+        <li>Bad sleep or low motivation</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Simple recovery rule</h3>
+      <p class="muted">If you feel run down for more than a week, reduce sets by ~20–30% for 1 week and focus on sleep + food.</p>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Lifestyle habits that help</h2>
+  <ul>
+    <li><strong>Daily steps:</strong> 6k–10k per day keeps you healthy and helps recovery.</li>
+    <li><strong>Hydration:</strong> drink water through the day (especially around training).</li>
+    <li><strong>Consistency:</strong> stick to this plan for 8–12 weeks before changing everything.</li>
+    <li><strong>Track lifts:</strong> write down weights/reps so you can progress.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Summary</h2>
+  <ul>
+    <li>Run Week 1 → Week 2 → repeat</li>
+    <li>Focus on good form and slow progression</li>
+    <li>Eat enough calories + protein to gain muscle</li>
+    <li>Sleep 7–9 hours and recover properly</li>
+  </ul>
+</div>
+
+</main>
+
+<footer>© BAIN FITNESS</footer>
+
+<!-- Exercise Video Modal -->
+<div id="exerciseModal" aria-hidden="true">
+  <div class="modal-inner">
+    <div class="modal-title" id="exerciseModalTitle">Exercise video</div>
+    <button class="modal-close" onclick="closeExerciseVideo()" aria-label="Close">✕</button>
+    <video id="exerciseVideo" controls>
+      <source id="exerciseVideoSrc" src="videos%20for%20website/lateral%20raises.mov" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<script>
+function openExerciseVideo(src, title){
+  var modal = document.getElementById('exerciseModal');
+  var video = document.getElementById('exerciseVideo');
+  var source = document.getElementById('exerciseVideoSrc');
+  var t = document.getElementById('exerciseModalTitle');
+  source.src = src;
+  t.textContent = title || 'Exercise video';
+  video.load();
+  modal.style.display = 'flex';
+  modal.setAttribute('aria-hidden','false');
+  // Try autoplay (may be blocked on some browsers unless user interacted)
+  try{ video.play(); }catch(e){}
+}
+function closeExerciseVideo(){
+  var modal = document.getElementById('exerciseModal');
+  var video = document.getElementById('exerciseVideo');
+  try{ video.pause(); video.currentTime = 0; }catch(e){}
+  modal.style.display = 'none';
+  modal.setAttribute('aria-hidden','true');
+}
+// Close when clicking backdrop
+document.addEventListener('click', function(e){
+  var modal = document.getElementById('exerciseModal');
+  if(!modal) return;
+  if(e.target === modal){ closeExerciseVideo(); }
+});
+// Close on Escape
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){ closeExerciseVideo(); }
+});
+</script>
+
+</body>
+</html>
